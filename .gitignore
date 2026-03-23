@@ -1,0 +1,35 @@
+# Only track DEI 5.0 Code Scripts/*.R, *.py, *.ipynb
+DEI 5.0 Data/
+DEI 5.0 Config/
+DEI 5.0 Visuals/
+DII4 Data for comparison/
+QA/
+To SSU/
+Booklet Prints/
+Dashboard Checklist/
+Database Prints/
+
+# IDE and project settings
+.idea/
+.Rproj.user/
+*.Rproj
+
+# R artifacts
+*.RData
+*.Rhistory
+*.rds
+*.rda
+
+# Large/binary files
+*.zip
+*.pdf
+*.twb
+*.xlsx
+*.csv
+*.xls
+*.parquet
+
+# OS / Box
+Thumbs.db
+.DS_Store
+*.conflict
